@@ -1,0 +1,1 @@
+this is the code of the jquery mobile
