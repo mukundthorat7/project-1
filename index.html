@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css" />
+    <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+    <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+</head>
+
+<body>
+    
+
+  <div data-role="page" id="home">
+    <div data-role="header" >
+        <h1>This is Home page</h1>
+    </div>
+    <div data-role="main" class="ui-content">
+         <ul data-role="listview" data-inset="true">
+            <li>point1</li>
+            <li>point2</li>
+            <li>point3</li>
+            <li>point4</li>
+         </ul>
+         <a href="#formpage" class="ui-btn ui-btn">Fll the form</a>
+    </div>
+    <div data-role="footer">
+         <h1>copyright all right reserved</h1>
+    </div>
+  </div>
+
+
+  <div data-role="page" id="formpage">
+         <div data-role="header">
+            <h1>this is form</h1>
+         </div>
+         <div data-role="main" class="ui-content">
+            <form action="">
+                <label for="name">Name</label>
+                <input type="text" id="name" placeholder="Enter Name">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter Email">
+                <label for="no">Number</label>
+                <input type="tel" id="no" placeholder="Enter Mobile No:">
+                <label for="pass">Password</label>
+                <input type="password" id="pass" placeholder="Enter password">
+                <input type="submit" value="Submit">
+
+
+
+            </form>
+            <a href="#home" class="ui-btn ui-btn-left">back</a>
+         </div>
+         <div data-role="footer">
+            <h1>copyright all right reserved</h1>
+         </div>
+  </div>
+
+</body>
+
+</html>
